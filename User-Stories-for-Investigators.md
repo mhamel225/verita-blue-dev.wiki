@@ -1,4 +1,4 @@
-1. View a list of all assigned complaints (whether closed or open)
+1. View a list of all assigned complaints (whether open or closed)
 1. Select a complaint from the list to view details of the complaint, including involved parties
 1. Add and validate involved parties to the complaint
 1. Add date/time stamped case notes to complaint
